@@ -1,0 +1,11 @@
+{
+    "name": "OurInstructor",
+    "alias": "ourinstructor",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\OurInstructor\\app\\Providers\\OurInstructorServiceProvider"
+    ],
+    "files": []
+}

@@ -1,0 +1,31 @@
+{
+    "name": "nwidart/liveclass",
+    "description": "",
+    "authors": [
+        {
+            "name": "Nicolas Widart",
+            "email": "n.widart@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Liveclass\\": "",
+            "Modules\\Liveclass\\App\\": "app/",
+            "Modules\\Liveclass\\Database\\Factories\\": "database/factories/",
+            "Modules\\Liveclass\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\Liveclass\\Tests\\": "tests/"
+        }
+    }
+}

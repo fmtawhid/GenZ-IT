@@ -1,0 +1,11 @@
+{
+    "name": "Liveclass",
+    "alias": "liveclass",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Liveclass\\app\\Providers\\LiveclassServiceProvider"
+    ],
+    "files": []
+}
